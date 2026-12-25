@@ -1,16 +1,12 @@
-# Demand Forecasting and Inventory Optimization System
+# 📦 Demand Forecasting and Inventory Optimization System
 
 Forecasts retail demand with XGBoost and recommends safety stock and reorder points through an interactive Streamlit dashboard.
 
-**[Open the live dashboard](PASTE-YOUR-DASHBOARD-LINK-HERE)**
+**🚀 [Open the live dashboard](PASTE-YOUR-DASHBOARD-LINK-HERE)**
 
 ## Overview
 
 Retailers lose sales when stock runs out and tie up money when they overstock. This project predicts daily demand for each store and item, then turns the forecast into guidance on when to reorder.
-
-## Dataset
-
-913,000 daily sales records from 10 stores and 50 items, covering 2013 to 2017. The forecast covers January to March 2018.
 
 ## Project workflow
 
@@ -22,7 +18,7 @@ Retailers lose sales when stock runs out and tie up money when they overstock. T
 - Studied the distribution of daily sales
 - Analysed daily, weekly, monthly and yearly trends
 - Compared sales by store, item and day of week
-- Used heatmaps to find monthly demand patterns across years, stores and items
+- Used heatmaps to find monthly demand patterns
 
 ### 3. Feature engineering
 - Calendar features: year, month, week, quarter, weekend, month start and end
@@ -43,7 +39,7 @@ Retailers lose sales when stock runs out and tie up money when they overstock. T
 - Used SHAP to identify the features that drive XGBoost predictions
 
 ### 7. Forecasting and inventory optimization
-- Forecast 90 days ahead, using each prediction as input for later days
+- Forecast January to March 2018, using each prediction as input for later days
 - Calculated safety stock and reorder points (7-day lead time, about 95% service level)
 - Assigned reorder priority and flagged high-demand days
 
@@ -68,6 +64,16 @@ Validation scores for one-day-ahead prediction:
 ## Tech stack
 
 Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost, SHAP, Streamlit
+
+## Project structure
+
+```
+├── app.py              # Streamlit dashboard
+├── requirements.txt    # Dependencies
+├── notebooks/          # Analysis and model training
+├── data/               # Data and result files
+└── models/             # Saved models and preprocessing pipeline
+```
 
 ## Run locally
 
