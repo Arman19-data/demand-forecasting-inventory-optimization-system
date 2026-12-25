@@ -1,7 +1,7 @@
 # 📦 Demand Forecasting and Inventory Optimization System
 Forecasts retail demand with XGBoost and recommends safety stock and reorder points through an interactive Streamlit dashboard.
 
-**🚀 [Open the live dashboard](PASTE-YOUR-DASHBOARD-LINK-HERE)**
+**🚀 [Open the live dashboard](https://demand-forecasting-inventory-optimization-system.streamlit.app/)**
 
 ## Overview
 
